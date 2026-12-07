@@ -1,0 +1,16 @@
+{
+  "name": "Khitanan Ceria",
+  "category": "khitanan",
+  "is_premium": false,
+  "sort": 930,
+  "palette": {
+    "bg": "#0e1417",
+    "surface": "#172126",
+    "text": "#e9f3f7",
+    "muted": "#9db4c0",
+    "accent": "#6ec8e3",
+    "accent_text": "#08222b",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Senja Premium",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 940,
+  "palette": {
+    "bg": "#160f14",
+    "surface": "#241a20",
+    "text": "#f6ebf0",
+    "muted": "#bfa7b4",
+    "accent": "#e8a0b4",
+    "accent_text": "#2a0f18",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

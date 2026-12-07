@@ -1,0 +1,16 @@
+{
+  "name": "Krem Tenang",
+  "category": "syari",
+  "is_premium": true,
+  "sort": 20,
+  "palette": {
+    "bg": "#F4F1EA",
+    "surface": "#FDFCF8",
+    "text": "#2A2723",
+    "muted": "#5C574F",
+    "accent": "#665643",
+    "accent_text": "#FDFCF8",
+    "font_head": "'Lora', Georgia, serif",
+    "font_body": "'Karla', system-ui, sans-serif"
+  }
+}

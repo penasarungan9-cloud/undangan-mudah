@@ -1,0 +1,106 @@
+/* Mihrab Emas — p07-mihrab-emas (premium, syari) */
+/* Font: 'Cormorant Garamond' / 'Jost' — Google Fonts, OFL 1.1 */
+/* Ornamen: SVG buatan sendiri (lihat LISENSI.md) */
+:root{
+  --bg:#10241C; --surface:#173128; --ink:#F2EFE3; --muted:#B2C1B6;
+  --accent:#C6A75A; --accent-ink:#10241C; --accent-soft:#142B22;
+  --line:#2A4438; --extra:#C6A75A;
+  --font-display:'Cormorant Garamond', Georgia, serif;
+  --font-body:'Jost', system-ui, sans-serif;
+  --radius:1px; --radius-lg:2px; --fs-couple:clamp(38px,11.8vw,54px);
+  --tracking-eyebrow:.32em; --shadow:0 20px 44px -28px rgba(0,0,0,.8);
+}
+body{font-weight:300; letter-spacing:.01em; background:var(--bg); color:var(--ink);}
+
+/* cover: mihrab garis emas */
+.cover{background:var(--bg); padding:12px;}
+.cover__orn{color:var(--accent); opacity:.5;}
+.cover__inner{
+  max-width:none; height:100%; padding:clamp(70px,18vw,104px) 26px 32px;
+  display:flex; flex-direction:column; justify-content:center; text-align:center;
+  background:radial-gradient(120% 80% at 50% 0%, #173128 0%, #10241C 68%);
+}
+.cover__photo{display:none;}
+.cover__kicker{font-size:9px; letter-spacing:.4em; text-transform:uppercase; color:var(--accent);}
+.cover__kicker b{display:block; font-family:var(--font-display); font-size:16px; letter-spacing:.02em; text-transform:none; color:#DCE4D6; margin-bottom:8px; font-weight:300;}
+.couple-line{margin:16px 0 12px; font-size:var(--fs-couple); line-height:.9; line-height:1.14; font-weight:300; color:#F7F2E2; letter-spacing:.01em;}
+.couple-line .amp{display:block; font-size:.44em; color:var(--accent); margin:.1em 0; font-style:italic;}
+.cover__date{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); padding-top:16px; border-top:1px solid rgba(198,167,90,.28);}
+.cover__place{font-size:11px; color:var(--muted); margin-top:5px;}
+.cover__btn{margin-top:22px; width:auto; padding:13px 32px; background:transparent; color:var(--accent); border:1px solid rgba(198,167,90,.55); letter-spacing:.24em; font-size:10px;}
+.cover__to{margin-top:20px; font-size:10px; letter-spacing:.06em; color:var(--muted); border:0; padding:0;}
+.cover__to strong{color:#F7F2E2; font-weight:400; letter-spacing:.14em; text-transform:uppercase; font-size:11px;}
+
+/* seksi */
+.sec{padding-block:clamp(48px,11vw,78px);}
+.sec--tint{background:var(--accent-soft);}
+.sec__head .title{font-size:clamp(24px,6.8vw,31px); font-weight:300; letter-spacing:.04em; color:#F7F2E2;}
+.sec__head .eyebrow{color:var(--accent);}
+.orn-div{display:block; width:120px; height:18px; margin:14px auto 0; color:var(--accent); opacity:.7;}
+.rule{display:none;}
+.lead{color:var(--muted); font-size:14.5px;}
+
+/* ayat */
+.sec-verse{background:var(--surface); border-block:1px solid var(--line);}
+.verse{color:#E9E4D4; font-size:clamp(15.5px,4.2vw,17.5px); line-height:1.95; font-weight:300;}
+.verse cite{color:var(--accent); font-size:9.5px; letter-spacing:.24em;}
+.verse .bismillah{font-family:var(--font-display); font-size:20px; color:var(--accent); margin-bottom:14px;}
+
+/* mempelai */
+.couple-duo{gap:28px;}
+.person__photo{
+  aspect-ratio:3/4; border:1px solid rgba(198,167,90,.35); border-radius:80px 80px 1px 1px;
+  background:linear-gradient(165deg,#1E3A2F,#132A21);
+}
+.person__photo span{color:#8FA294;}
+.person__name{font-size:24px; font-weight:300; letter-spacing:.02em; margin-top:18px; color:#F7F2E2;}
+.person__meta{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); margin-top:6px;}
+.person__parents{font-size:12px; color:var(--muted);}
+.person__ig{color:var(--accent); text-transform:uppercase; font-size:9.5px; letter-spacing:.18em;}
+.and-sign{font-size:22px; color:var(--accent); font-style:italic;}
+
+/* countdown: angka tanpa kotak, garis atas-bawah */
+.cd{max-width:none; gap:0; border-block:1px solid rgba(198,167,90,.25);}
+.cd__box{border:0; border-left:1px solid rgba(198,167,90,.18); border-radius:0; background:transparent; padding:16px 2px;}
+.cd__box:first-child{border-left:0;}
+.cd__num{font-weight:300; color:#F7F2E2; font-size:clamp(24px,7.6vw,32px);}
+.cd__lbl{color:var(--accent); font-size:8px; letter-spacing:.18em;}
+.cd-date{text-align:center; margin-top:14px; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+
+/* acara */
+.event{background:var(--surface); border:1px solid var(--line); border-radius:1px; padding:28px 20px;}
+.event__name{font-weight:300; font-size:21px; letter-spacing:.04em; color:#F7F2E2;}
+.event__when{color:var(--accent); font-size:9px; letter-spacing:.22em; margin-top:12px;}
+.event__time{color:#E9E4D4;}
+.event .btn{width:100%; background:transparent; color:var(--accent); border-color:rgba(198,167,90,.5); letter-spacing:.22em;}
+.map-wrap{border-color:var(--line); background:#142B22;}
+.map-fallback span{color:#8FA294;}
+
+/* galeri */
+.gal{gap:6px;}
+.gal__item{border:1px solid var(--line); border-radius:1px; background:linear-gradient(160deg,#1E3A2F,#132A21);}
+.gal__item:first-child{border-radius:60px 60px 1px 1px;}
+.gal__item span{color:#8FA294;}
+
+/* amplop */
+.gift-card{background:var(--surface); border:1px solid var(--line); border-radius:1px;}
+.gift-card__bank{color:var(--accent); letter-spacing:.24em;}
+.acct{color:#F7F2E2; font-weight:300; letter-spacing:.08em;}
+.acct-owner{color:var(--muted);}
+.btn{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); border-radius:1px; letter-spacing:.2em; font-size:10.5px;}
+.btn--ghost{background:transparent; color:var(--accent); border-color:rgba(198,167,90,.4);}
+.qris{border-color:var(--line); color:#8FA294; background:repeating-linear-gradient(45deg,transparent 0 8px,#162F26 8px 9px);}
+
+/* rsvp */
+.input,.select,.textarea{background:#13291F; border-color:var(--line); color:var(--ink);}
+.input::placeholder,.textarea::placeholder{color:#7E9186;}
+.attend label{background:transparent; border-color:var(--line); color:var(--muted);}
+.attend label:has(input:checked){border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); color:#F7F2E2;}
+.wish{background:var(--surface); border-color:var(--line);}
+.wish__name{color:#F7F2E2; font-weight:400;}
+.wish__tag{color:var(--accent);}
+.note{border-color:var(--accent); color:var(--muted);}
+
+/* footer */
+.credit{color:#8FA294; border-top:1px solid var(--line);}
+.credit b{color:var(--accent);}

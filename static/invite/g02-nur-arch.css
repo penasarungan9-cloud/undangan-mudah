@@ -1,0 +1,103 @@
+/* Nur Arch — g02-nur-arch (gratis, syari) */
+/* Font: 'Amiri' / 'Lato' — Google Fonts, OFL 1.1 */
+/* Ornamen: SVG buatan sendiri (lihat LISENSI.md) */
+:root{
+  --bg:#FAF6EC; --surface:#FFFDF7; --ink:#1B3A2F; --muted:#54685E;
+  --accent:#14624B; --accent-ink:#FFFDF7; --accent-soft:#EFEBDD;
+  --line:#E0D6BE; --extra:#7F6434;
+  --font-display:'Amiri', Georgia, serif;
+  --font-body:'Lato', system-ui, sans-serif;
+  --radius:2px; --radius-lg:4px; --fs-couple:clamp(36px,11.4vw,52px);
+  --tracking-eyebrow:.2em;
+}
+body{font-weight:400; letter-spacing:.004em;}
+
+/* cover: arch mihrab */
+.cover{background:var(--bg); padding:14px;}
+.cover__orn{color:var(--extra); opacity:.55;}
+.cover__inner{
+  max-width:none; height:100%; padding:clamp(44px,12vw,66px) 24px 26px;
+  background:var(--surface); border:1px solid var(--line);
+  border-radius:190px 190px 2px 2px; display:flex; flex-direction:column; justify-content:center;
+}
+.cover__photo{
+  width:74px; height:74px; aspect-ratio:1; margin:0 auto 16px; border-radius:50%;
+  border:1px solid var(--line); background:linear-gradient(160deg,#E7E9DA,#D3D8C4);
+}
+.cover__photo span{font-size:8px; letter-spacing:.1em; color:#4E5A4B;}
+.cover__kicker{font-size:9px; letter-spacing:.34em; text-transform:uppercase; color:var(--extra); font-weight:700;}
+.cover__kicker b{display:block; font-family:var(--font-display); font-size:15px; letter-spacing:0; text-transform:none; color:var(--accent); margin-bottom:6px; font-weight:400;}
+.couple-line{font-size:var(--fs-couple); line-height:1.14; margin:14px 0 8px; font-weight:400;}
+.couple-line .amp{display:block; font-size:.5em; color:var(--extra); margin:.08em 0;}
+.cover__date{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); padding-top:12px; border-top:1px solid var(--line);}
+.cover__place{font-size:11.5px; color:var(--muted); margin-top:4px;}
+.cover__btn{margin-top:18px; border-radius:999px; padding:12px 30px; width:auto;}
+.cover__to{margin-top:16px; padding-top:12px; border-top:1px solid var(--line); font-size:11px; color:var(--muted);}
+.cover__to strong{color:var(--ink);}
+
+/* seksi */
+.sec{padding-block:clamp(50px,11.5vw,80px);}
+.sec--tint{background:var(--accent-soft);}
+.sec__head .title{font-size:clamp(25px,7.4vw,33px); line-height:1.24;}
+.sec__head .eyebrow{color:var(--accent);}
+.orn-div{display:block; width:110px; height:18px; margin:12px auto 0; color:var(--extra); opacity:.75;}
+.rule{display:none;}
+.lead{font-size:14.5px;}
+
+/* ayat */
+.sec-verse{background:var(--surface); border-block:1px solid var(--line);}
+.verse{font-size:clamp(16px,4.4vw,18.5px); line-height:1.95;}
+.verse cite{color:var(--accent); font-size:9.5px; letter-spacing:.22em;}
+.verse .bismillah{
+  font-family:var(--font-display); font-size:21px; color:var(--accent);
+  margin-bottom:14px; letter-spacing:.02em;
+}
+
+/* mempelai */
+.couple-duo{gap:28px;}
+.person__photo{border-radius:150px 150px 2px 2px; aspect-ratio:3/4; border:1px solid var(--line); background:linear-gradient(160deg,#E7E9DA,#D3D8C4);}
+.person__photo span{color:#4E5A4B;}
+.person__name{font-size:24px; margin-top:16px;}
+.person__meta{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-top:6px;}
+.person__ig{text-transform:none; letter-spacing:.02em; color:var(--accent);}
+.and-sign{font-size:28px; color:var(--extra);}
+
+/* countdown */
+.cd{gap:7px;}
+.cd__box{background:var(--surface); border:1px solid var(--line); border-radius:60px 60px 2px 2px; padding:16px 2px 12px;}
+.cd__num{color:var(--accent); font-size:clamp(23px,7.2vw,30px);}
+.cd__lbl{font-size:8.5px; letter-spacing:.14em;}
+.cd-date{text-align:center; margin-top:14px; font-size:10.5px; letter-spacing:.14em; color:var(--muted);}
+
+/* acara */
+.event{background:var(--surface); border:1px solid var(--line); border-radius:60px 60px 4px 4px; padding:30px 22px 26px;}
+.event__name{font-size:22px;}
+.event__when{color:var(--extra); font-size:10px; letter-spacing:.18em; margin-top:12px; font-weight:700;}
+.event .btn{width:100%; border-radius:999px; background:transparent; color:var(--accent); border-color:var(--accent);}
+.map-wrap{border-radius:2px; border-color:var(--line); background:#E2E5D2;}
+.map-fallback span{color:#4E5A4B;}
+
+/* galeri */
+.gal{gap:7px;}
+.gal__item{border:1px solid var(--line); border-radius:90px 90px 2px 2px; background:linear-gradient(160deg,#E7E9DA,#D3D8C4);}
+.gal__item:first-child{border-radius:120px 120px 2px 2px;}
+.gal__item span{color:#4E5A4B;}
+
+/* amplop */
+.gift-card{background:var(--surface); border:1px solid var(--line); border-radius:4px;}
+.gift-card__bank{color:var(--accent);}
+.acct{color:var(--ink);}
+.btn{border-radius:999px; letter-spacing:.14em; font-size:11px;}
+.btn--ghost{background:transparent; color:var(--accent); border-color:var(--line);}
+.qris{border-radius:4px; border-style:dashed; background:repeating-linear-gradient(45deg,transparent 0 8px,#EFEBDD 8px 9px);}
+
+/* rsvp */
+.input,.select,.textarea{border-radius:10px; background:var(--surface);}
+.attend label{border-radius:999px;}
+.wish{border-radius:10px; background:var(--surface);}
+.wish__tag{color:var(--accent);}
+
+/* footer + watermark gratis */
+.credit{color:var(--muted); font-size:10px;}
+.credit--wm{background:var(--surface); border-top:1px solid var(--line);}
+.credit b{color:var(--accent); letter-spacing:.1em;}

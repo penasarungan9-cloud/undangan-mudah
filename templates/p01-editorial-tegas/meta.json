@@ -1,0 +1,16 @@
+{
+  "name": "Editorial Tegas",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 13,
+  "palette": {
+    "bg": "#F7F5F2",
+    "surface": "#FFFFFF",
+    "text": "#14100E",
+    "muted": "#57514C",
+    "accent": "#A8402A",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Playfair Display', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

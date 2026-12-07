@@ -1,0 +1,16 @@
+{
+  "name": "Floral Rose",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 14,
+  "palette": {
+    "bg": "#FDF4F1",
+    "surface": "#FFFBFA",
+    "text": "#3A2328",
+    "muted": "#6B4E53",
+    "accent": "#93424D",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Lora', Georgia, serif",
+    "font_body": "'Work Sans', system-ui, sans-serif"
+  }
+}

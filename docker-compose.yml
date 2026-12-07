@@ -1,0 +1,33 @@
+# UndanganKita v1 — compose untuk repo ini (context = root repo).
+# Tes lokal:  SI_SECRET_PASSWORD=ganti-ini docker compose up --build
+# Di Easypanel biasanya cukup service App + Dockerfile, compose ini untuk cadangan/VPS manual.
+services:
+  undangan:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: undangan-v1:local
+    container_name: undangan-v1
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8090"
+      SI_SECRET_PASSWORD: "${SI_SECRET_PASSWORD:-}"
+      UKITA_ADMIN_EMAIL: "${UKITA_ADMIN_EMAIL:-admin@undangankita.local}"
+    volumes:
+      - undangan_data:/app/data
+      - undangan_uploads:/app/uploads
+      - undangan_backups:/app/backups
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8090/healthz', timeout=3).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  undangan_data:
+  undangan_uploads:
+  undangan_backups:

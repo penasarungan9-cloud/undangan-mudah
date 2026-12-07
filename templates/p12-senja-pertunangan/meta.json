@@ -1,0 +1,16 @@
+{
+  "name": "Senja Pertunangan",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 24,
+  "palette": {
+    "bg": "#F8F1F5",
+    "surface": "#FFFCFD",
+    "text": "#35202E",
+    "muted": "#6A5361",
+    "accent": "#71395A",
+    "accent_text": "#FFFCFD",
+    "font_head": "'Italiana', Georgia, serif",
+    "font_body": "'Jost', system-ui, sans-serif"
+  }
+}

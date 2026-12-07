@@ -1,0 +1,16 @@
+{
+  "name": "Krem Klasik",
+  "category": "khitanan",
+  "is_premium": true,
+  "sort": 23,
+  "palette": {
+    "bg": "#FAF4E9",
+    "surface": "#FFFDF7",
+    "text": "#33291D",
+    "muted": "#665845",
+    "accent": "#7F5226",
+    "accent_text": "#FFFDF7",
+    "font_head": "'Bitter', Georgia, serif",
+    "font_body": "'Nunito Sans', system-ui, sans-serif"
+  }
+}

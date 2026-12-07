@@ -1,0 +1,96 @@
+/* Krem Klasik — p11-krem-klasik (premium, khitanan) */
+/* Font: 'Bitter' / 'Nunito Sans' — Google Fonts, OFL 1.1 */
+/* Ornamen: SVG buatan sendiri (lihat LISENSI.md) */
+:root{
+  --bg:#FAF4E9; --surface:#FFFDF7; --ink:#33291D; --muted:#665845;
+  --accent:#7F5226; --accent-ink:#FFFDF7; --accent-soft:#F1E7D5;
+  --line:#E4D5BB; --extra:#7F5226;
+  --font-display:'Bitter', Georgia, serif;
+  --font-body:'Nunito Sans', system-ui, sans-serif;
+  --radius:0px; --radius-lg:0px; --fs-couple:clamp(32px,10vw,44px);
+  --tracking-eyebrow:.28em;
+}
+body{font-weight:300; letter-spacing:.006em;}
+
+/* cover: bingkai ganda */
+.cover{background:var(--accent-soft); padding:12px;}
+.cover__orn{color:var(--accent); opacity:.55;}
+.cover__inner{
+  max-width:none; height:100%; padding:clamp(58px,16vw,86px) 28px calc(28px + env(safe-area-inset-bottom));
+  background:var(--surface); border:1px solid var(--line);
+  text-align:center; display:flex; flex-direction:column; justify-content:center;
+}
+.cover__photo{
+  width:76px; height:76px; aspect-ratio:1; margin:0 auto 18px; border-radius:50%;
+  background:linear-gradient(160deg,#EFE2CB,#DCC9A9); border:1px solid var(--line);
+}
+.cover__photo span{font-size:8px; color:#5E4C33;}
+.cover__kicker{font-size:9px; letter-spacing:.42em; text-transform:uppercase; color:var(--accent);}
+.couple-line{margin:14px 0 10px; font-size:var(--fs-couple); line-height:1.14; font-weight:400; letter-spacing:.02em;}
+.couple-line .nm{display:block;}
+.couple-line .amp{display:none;}
+.cover__date{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); padding-top:14px; border-top:1px solid var(--line);}
+.cover__place{font-size:11.5px; color:var(--muted); margin-top:5px;}
+.cover__btn{margin-top:20px; width:auto; padding:12px 30px; border-radius:0; letter-spacing:.22em; font-size:10px;}
+.cover__to{margin-top:18px; font-size:10.5px; color:var(--muted); border:0; padding:0;}
+.cover__to strong{color:var(--ink); letter-spacing:.1em;}
+
+/* seksi */
+.sec{padding-block:clamp(46px,10.5vw,74px);}
+.sec--tint{background:var(--accent-soft);}
+.sec__head .title{font-size:clamp(22px,6.2vw,27px); font-weight:400; letter-spacing:.04em; text-transform:uppercase; line-height:1.42;}
+.sec__head .eyebrow{color:var(--accent);}
+.orn-div{display:block; width:110px; height:14px; margin:12px auto 0; color:var(--accent); opacity:.7;}
+.rule{display:none;}
+.lead{font-size:14.5px;}
+
+/* pembuka */
+.verse{font-size:clamp(15.5px,4.2vw,17.5px); line-height:1.88;}
+.verse cite{color:var(--accent); font-size:9.5px; letter-spacing:.2em;}
+
+/* orang */
+.couple-duo{gap:24px;}
+.person__photo{aspect-ratio:4/5; border:1px solid var(--line); border-radius:0; background:linear-gradient(160deg,#EFE2CB,#DCC9A9); padding:0;}
+.person__photo span{color:#5E4C33;}
+.person__name{font-size:20px; letter-spacing:.04em; text-transform:uppercase; margin-top:16px;}
+.person__meta{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin-top:6px;}
+.person__ig{text-transform:none; letter-spacing:.02em; color:var(--accent);}
+.and-sign{font-size:18px; color:var(--accent);}
+
+/* countdown: bingkai kotak */
+.cd{gap:5px;}
+.cd__box{background:transparent; border:1px solid var(--line); border-radius:0; padding:15px 2px 11px; position:relative;}
+.cd__box::after{content:''; position:absolute; inset:3px; border:1px solid rgba(127,82,38,.12); pointer-events:none;}
+.cd__num{color:var(--accent); font-size:clamp(22px,7vw,28px);}
+.cd__lbl{font-size:8px; letter-spacing:.14em;}
+.cd-date{text-align:center; margin-top:14px; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+
+/* acara */
+.event{background:var(--surface); border:1px solid var(--line); border-radius:0; padding:26px 20px;}
+.event__name{font-size:18px; text-transform:uppercase; letter-spacing:.08em;}
+.event__when{color:var(--accent); font-size:9px; letter-spacing:.2em; margin-top:12px;}
+.event .btn{width:100%; border-radius:0; background:transparent; color:var(--ink); border-color:var(--ink);}
+.map-wrap{border-radius:0; border-color:var(--line); background:#E8D9BF;}
+
+/* galeri */
+.gal{gap:6px;}
+.gal__item{border:1px solid var(--line); border-radius:0; background:linear-gradient(160deg,#EFE2CB,#DCC9A9);}
+.gal__item span{color:#5E4C33;}
+
+/* amplop */
+.gift-card{background:var(--surface); border:1px solid var(--line); border-radius:0; position:relative;}
+.gift-card::after{content:''; position:absolute; inset:5px; border:1px solid rgba(127,82,38,.1); pointer-events:none;}
+.gift-card__bank{color:var(--accent);}
+.acct{letter-spacing:.08em;}
+.btn{border-radius:0; letter-spacing:.2em; font-size:10.5px;}
+.btn--ghost{background:transparent; color:var(--accent); border-color:var(--line);}
+.qris{border-radius:0; background:repeating-linear-gradient(45deg,transparent 0 8px,#F3E9D8 8px 9px);}
+
+/* rsvp */
+.input,.select,.textarea{border-radius:0; background:var(--surface);}
+.attend label{border-radius:0;}
+.wish{border-radius:0; background:var(--surface); border-color:var(--line);}
+.wish__tag{color:var(--accent);}
+
+/* footer */
+.credit{color:var(--muted);}

@@ -1,0 +1,16 @@
+{
+  "name": "Deco Navy",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 16,
+  "palette": {
+    "bg": "#0F1A2B",
+    "surface": "#16263C",
+    "text": "#F3EFE4",
+    "muted": "#B3BFCE",
+    "accent": "#C9A227",
+    "accent_text": "#0F1A2B",
+    "font_head": "'Cinzel', Georgia, serif",
+    "font_body": "'Jost', system-ui, sans-serif"
+  }
+}

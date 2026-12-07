@@ -1,0 +1,16 @@
+{
+  "name": "Bersih Sage",
+  "category": "pernikahan",
+  "is_premium": false,
+  "sort": 10,
+  "palette": {
+    "bg": "#FBF9F4",
+    "surface": "#FFFFFF",
+    "text": "#1F2A24",
+    "muted": "#55635A",
+    "accent": "#5E7154",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Karla', system-ui, sans-serif"
+  }
+}

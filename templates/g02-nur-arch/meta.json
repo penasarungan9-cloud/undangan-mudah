@@ -1,0 +1,16 @@
+{
+  "name": "Nur Arch",
+  "category": "syari",
+  "is_premium": false,
+  "sort": 11,
+  "palette": {
+    "bg": "#FAF6EC",
+    "surface": "#FFFDF7",
+    "text": "#1B3A2F",
+    "muted": "#54685E",
+    "accent": "#14624B",
+    "accent_text": "#FFFDF7",
+    "font_head": "'Amiri', Georgia, serif",
+    "font_body": "'Lato', system-ui, sans-serif"
+  }
+}

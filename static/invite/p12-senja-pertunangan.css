@@ -1,0 +1,101 @@
+/* Senja Pertunangan — p12-senja-pertunangan (premium, pertunangan) */
+/* Font: 'Italiana' / 'Jost' — Google Fonts, OFL 1.1 */
+/* Ornamen: SVG buatan sendiri (lihat LISENSI.md) */
+:root{
+  --bg:#F8F1F5; --surface:#FFFCFD; --ink:#35202E; --muted:#6A5361;
+  --accent:#71395A; --accent-ink:#FFFCFD; --accent-soft:#F1E3EA;
+  --line:#EAD7E1; --extra:#786143;
+  --font-display:'Italiana', Georgia, serif;
+  --font-body:'Jost', system-ui, sans-serif;
+  --radius:1px; --radius-lg:2px; --fs-couple:clamp(30px,9.4vw,42px);
+  --tracking-eyebrow:.36em;
+}
+body{font-weight:300; letter-spacing:.012em;}
+
+/* cover: cincin garis */
+.cover{background:var(--bg); padding:16px; display:block;}
+.cover__orn{color:var(--accent); opacity:.4;}
+.cover__inner{
+  max-width:none; height:100%; padding:clamp(88px,24vw,120px) 26px calc(28px + env(safe-area-inset-bottom));
+  text-align:center; display:flex; flex-direction:column; justify-content:center;
+  border:1px solid var(--line);
+}
+.cover__photo{display:none;}
+.cover__kicker{font-size:8.5px; letter-spacing:.44em; text-transform:uppercase; color:var(--extra);}
+.couple-line{
+  margin:26px -26px 20px; padding:22px 18px; font-size:var(--fs-couple); line-height:1.3;
+  text-transform:uppercase; letter-spacing:.14em; font-weight:400;
+  background:var(--accent); color:#FFFCFD;
+}
+.couple-line .amp{display:block; font-size:.5em; letter-spacing:.1em; color:var(--extra); margin:.1em 0;}
+.cover__date{font-size:9.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--muted);}
+.cover__place{font-size:11px; color:var(--muted); margin-top:6px;}
+.cover__btn{
+  margin-top:26px; width:auto; padding:13px 34px; border-radius:0;
+  background:transparent; color:var(--accent); border:1px solid var(--accent);
+  letter-spacing:.26em; font-size:10px;
+}
+.cover__to{margin-top:24px; padding-top:16px; border-top:1px solid var(--line); font-size:10px; color:var(--muted);}
+.cover__to strong{color:var(--ink); font-weight:400; letter-spacing:.16em; text-transform:uppercase; font-size:11px;}
+
+/* seksi */
+.sec{padding-block:clamp(50px,11.5vw,82px);}
+.sec--tint{background:var(--accent-soft);}
+.sec__head .title{font-size:clamp(24px,6.8vw,30px); text-transform:uppercase; letter-spacing:.14em; font-weight:400; line-height:1.5;}
+.sec__head .eyebrow{color:var(--extra);}
+.orn-div{display:block; width:74px; height:16px; margin:14px auto 0; color:var(--accent); opacity:.55;}
+.rule{display:none;}
+.lead{font-size:14.5px;}
+
+/* pembuka */
+.sec-verse{border-block:1px solid var(--line); background:var(--surface);}
+.verse{font-size:clamp(15px,4.1vw,17px); line-height:1.95;}
+.verse cite{color:var(--extra); font-size:9px; letter-spacing:.26em;}
+
+/* orang */
+.couple-duo{gap:30px;}
+.person__photo{aspect-ratio:3/4; border:1px solid var(--line); border-radius:50% 50% 1px 1px / 26% 26% 1px 1px; background:linear-gradient(160deg,#F0DFE8,#DFC6D4);}
+.person__photo span{color:#5D4653;}
+.person__name{font-size:20px; text-transform:uppercase; letter-spacing:.1em; margin-top:18px;}
+.person__meta{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--extra); margin-top:8px;}
+.person__ig{text-transform:none; letter-spacing:.04em; font-size:12px; color:var(--accent);}
+.and-sign{font-size:0; height:1px; width:30px; margin:0 auto; background:var(--extra); opacity:.5;}
+
+/* countdown: angka renggang tanpa kotak */
+.cd{max-width:none; gap:0; border-block:1px solid var(--line);}
+.cd__box{border:0; border-left:1px solid var(--line); border-radius:0; background:transparent; padding:18px 2px 14px;}
+.cd__box:first-child{border-left:0;}
+.cd__num{font-size:clamp(24px,7.4vw,31px); color:var(--accent); letter-spacing:.04em;}
+.cd__lbl{font-size:7.5px; letter-spacing:.2em;}
+.cd-date{text-align:center; margin-top:16px; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted);}
+
+/* acara */
+.event{background:var(--surface); border:1px solid var(--line); border-radius:1px; padding:28px 20px;}
+.event__name{font-size:18px; text-transform:uppercase; letter-spacing:.12em;}
+.event__when{color:var(--extra); font-size:9px; letter-spacing:.24em; margin-top:12px;}
+.event .btn{width:100%; border-radius:0; background:transparent; color:var(--accent); border-color:var(--line); letter-spacing:.22em;}
+.map-wrap{border-radius:1px; border-color:var(--line); background:#E6D6DF;}
+
+/* galeri */
+.gal{gap:8px;}
+.gal__item{border:1px solid var(--line); border-radius:1px; background:linear-gradient(160deg,#F0DFE8,#DFC6D4);}
+.gal__item:first-child{border-radius:120px 120px 1px 1px;}
+.gal__item span{color:#5D4653;}
+
+/* amplop */
+.gift-card{background:var(--surface); border:1px solid var(--line); border-radius:1px;}
+.gift-card__bank{color:var(--extra); letter-spacing:.26em;}
+.acct{font-size:21px; letter-spacing:.1em;}
+.btn{border-radius:1px; letter-spacing:.22em; font-size:10px;}
+.btn--ghost{background:transparent; color:var(--accent); border-color:var(--line);}
+.qris{border-radius:1px; background:repeating-linear-gradient(45deg,transparent 0 8px,#F5EAF0 8px 9px);}
+
+/* rsvp */
+.input,.select,.textarea{border-radius:1px; background:var(--surface);}
+.attend label{border-radius:1px;}
+.wish{border-radius:1px; background:var(--surface);}
+.wish__name{text-transform:uppercase; letter-spacing:.1em; font-size:11.5px; font-weight:500;}
+.wish__tag{color:var(--extra);}
+
+/* footer */
+.credit{color:var(--muted); font-size:9.5px; letter-spacing:.24em;}

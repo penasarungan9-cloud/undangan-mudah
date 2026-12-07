@@ -1,0 +1,16 @@
+{
+  "name": "Tropis Palem",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 15,
+  "palette": {
+    "bg": "#F6F3E7",
+    "surface": "#FFFDF4",
+    "text": "#16332A",
+    "muted": "#4C6156",
+    "accent": "#1C5741",
+    "accent_text": "#FFFDF4",
+    "font_head": "'Marcellus', Georgia, serif",
+    "font_body": "'Rubik', system-ui, sans-serif"
+  }
+}

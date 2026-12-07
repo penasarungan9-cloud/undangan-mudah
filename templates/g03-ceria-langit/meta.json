@@ -1,0 +1,16 @@
+{
+  "name": "Ceria Langit",
+  "category": "khitanan",
+  "is_premium": false,
+  "sort": 12,
+  "palette": {
+    "bg": "#EDF5FB",
+    "surface": "#FFFFFF",
+    "text": "#17324A",
+    "muted": "#4A6072",
+    "accent": "#2A6C9A",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Fraunces', Georgia, serif",
+    "font_body": "'Quicksand', system-ui, sans-serif"
+  }
+}

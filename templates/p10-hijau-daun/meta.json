@@ -1,0 +1,16 @@
+{
+  "name": "Hijau Daun",
+  "category": "khitanan",
+  "is_premium": true,
+  "sort": 22,
+  "palette": {
+    "bg": "#F1F8F0",
+    "surface": "#FFFFFF",
+    "text": "#1C3A25",
+    "muted": "#4F6755",
+    "accent": "#2C6A3C",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Bitter', Georgia, serif",
+    "font_body": "'Quicksand', system-ui, sans-serif"
+  }
+}

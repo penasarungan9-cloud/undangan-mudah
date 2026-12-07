@@ -1,0 +1,16 @@
+{
+  "name": "Rose Gold Premium",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 950,
+  "palette": {
+    "bg": "#171112",
+    "surface": "#241a1b",
+    "text": "#f7eeea",
+    "muted": "#c0a49f",
+    "accent": "#e0a48e",
+    "accent_text": "#2b1510",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

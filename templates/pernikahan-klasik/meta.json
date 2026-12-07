@@ -1,0 +1,16 @@
+{
+  "name": "Klasik Emas",
+  "category": "pernikahan",
+  "is_premium": false,
+  "sort": 910,
+  "palette": {
+    "bg": "#14110f",
+    "surface": "#221d19",
+    "text": "#f4ece1",
+    "muted": "#b9aa97",
+    "accent": "#d4af37",
+    "accent_text": "#1a1508",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

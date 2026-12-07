@@ -1,0 +1,16 @@
+{
+  "name": "Mihrab Emas",
+  "category": "syari",
+  "is_premium": true,
+  "sort": 19,
+  "palette": {
+    "bg": "#10241C",
+    "surface": "#173128",
+    "text": "#F2EFE3",
+    "muted": "#B2C1B6",
+    "accent": "#C6A75A",
+    "accent_text": "#10241C",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Jost', system-ui, sans-serif"
+  }
+}

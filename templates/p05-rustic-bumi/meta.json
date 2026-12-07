@@ -1,0 +1,16 @@
+{
+  "name": "Rustic Bumi",
+  "category": "pernikahan",
+  "is_premium": true,
+  "sort": 17,
+  "palette": {
+    "bg": "#F6EEE1",
+    "surface": "#FFFBF3",
+    "text": "#33251A",
+    "muted": "#6B5747",
+    "accent": "#88442A",
+    "accent_text": "#FFF9F0",
+    "font_head": "'Fraunces', Georgia, serif",
+    "font_body": "'Nunito Sans', system-ui, sans-serif"
+  }
+}

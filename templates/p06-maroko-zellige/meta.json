@@ -1,0 +1,16 @@
+{
+  "name": "Maroko Zellige",
+  "category": "syari",
+  "is_premium": true,
+  "sort": 18,
+  "palette": {
+    "bg": "#FBF3E9",
+    "surface": "#FFFCF6",
+    "text": "#20313A",
+    "muted": "#516369",
+    "accent": "#1C5A6B",
+    "accent_text": "#FFFCF6",
+    "font_head": "'El Messiri', Georgia, serif",
+    "font_body": "'Poppins', system-ui, sans-serif"
+  }
+}

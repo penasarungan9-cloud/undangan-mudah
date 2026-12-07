@@ -1,0 +1,16 @@
+{
+  "name": "Syari Elegan",
+  "category": "syari",
+  "is_premium": false,
+  "sort": 920,
+  "palette": {
+    "bg": "#0f1614",
+    "surface": "#182220",
+    "text": "#eaf2ee",
+    "muted": "#9fb3aa",
+    "accent": "#9ecfb8",
+    "accent_text": "#0c1512",
+    "font_head": "'Cormorant Garamond', Georgia, serif",
+    "font_body": "'Inter', system-ui, sans-serif"
+  }
+}

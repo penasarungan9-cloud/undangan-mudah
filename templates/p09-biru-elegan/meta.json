@@ -1,0 +1,16 @@
+{
+  "name": "Biru Elegan",
+  "category": "khitanan",
+  "is_premium": true,
+  "sort": 21,
+  "palette": {
+    "bg": "#EEF4F9",
+    "surface": "#FFFFFF",
+    "text": "#12283C",
+    "muted": "#4A5F70",
+    "accent": "#1B4A6E",
+    "accent_text": "#FFFFFF",
+    "font_head": "'Fraunces', Georgia, serif",
+    "font_body": "'Manrope', system-ui, sans-serif"
+  }
+}

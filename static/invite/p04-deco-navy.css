@@ -1,0 +1,125 @@
+/* Deco Navy — p04-deco-navy (premium, pernikahan) */
+/* Font: 'Cinzel' / 'Jost' — Google Fonts, OFL 1.1 */
+/* Ornamen: SVG buatan sendiri (lihat LISENSI.md) */
+:root{
+  --bg:#0F1A2B; --surface:#16263C; --ink:#F3EFE4; --muted:#B3BFCE;
+  --accent:#C9A227; --accent-ink:#0F1A2B; --accent-soft:#142234;
+  --line:#2E4257; --extra:#C9A227;
+  --font-display:'Cinzel', Georgia, serif;
+  --font-body:'Jost', system-ui, sans-serif;
+  --radius:0px; --radius-lg:0px; --fs-couple:clamp(30px,9vw,42px);
+  --tracking-eyebrow:.3em; --shadow:0 20px 44px -26px rgba(0,0,0,.75);
+}
+body{font-weight:300; letter-spacing:.01em; background:var(--bg); color:var(--ink);}
+
+/* cover: bingkai ganda + kipas deco */
+.cover{background:var(--bg); padding:10px;}
+.cover__orn{color:var(--accent); opacity:.55;}
+.cover__inner{
+  max-width:none; height:100%; padding:clamp(64px,17vw,96px) 26px 30px;
+  display:flex; flex-direction:column; justify-content:center; text-align:center;
+  background:
+    repeating-linear-gradient(135deg, rgba(201,162,39,.035) 0 1px, transparent 1px 9px),
+    var(--bg);
+}
+.cover__photo{display:none;}
+.cover__kicker{font-size:9px; letter-spacing:.44em; text-transform:uppercase; color:var(--accent);}
+.couple-line{
+  margin:18px 0 16px; font-size:var(--fs-couple); line-height:.1em; line-height:1.3;
+  text-transform:uppercase; letter-spacing:.16em; font-weight:400; color:#FBF6E7;
+}
+.couple-line .amp{
+  display:block; font-size:.46em; letter-spacing:0; color:var(--accent);
+  margin:.16em 0; font-family:var(--font-body); font-weight:300;
+}
+.cover__date{
+  font-size:10px; letter-spacing:.24em; text-transform:uppercase; color:#D6DDD4;
+  padding-top:16px; position:relative;
+}
+.cover__date::before{
+  content:''; position:absolute; left:50%; top:0; transform:translateX(-50%);
+  width:64px; height:1px; background:var(--accent); opacity:.7;
+}
+.cover__place{font-size:11px; color:var(--muted); margin-top:5px;}
+.cover__btn{
+  margin-top:22px; width:auto; padding:14px 34px; border-radius:0;
+  background:transparent; color:var(--accent); border:1px solid var(--accent);
+  letter-spacing:.26em; font-size:10.5px;
+}
+.cover__to{margin-top:20px; font-size:10px; letter-spacing:.08em; color:var(--muted); border:0; padding:0;}
+.cover__to strong{color:var(--ink); font-weight:400; letter-spacing:.16em; text-transform:uppercase; font-size:11px;}
+
+/* seksi */
+.sec{padding-block:clamp(48px,11vw,76px);}
+.sec--tint{background:var(--accent-soft);}
+.sec__head .title{font-size:clamp(20px,5.6vw,25px); text-transform:uppercase; letter-spacing:.16em; line-height:1.5; color:#FBF6E7;}
+.sec__head .eyebrow{color:var(--accent);}
+.sec__head .rule{display:none;}
+.orn-div{display:block; width:120px; height:18px; margin:14px auto 0; color:var(--accent); opacity:.75;}
+.lead{color:var(--muted); font-size:14px;}
+
+/* ayat */
+.sec-verse{background:var(--surface); border-block:1px solid var(--line);}
+.verse{color:#EFEADA; font-size:clamp(15px,4.2vw,17px); line-height:1.9;}
+.verse cite{color:var(--accent); font-size:9.5px; letter-spacing:.24em;}
+
+/* mempelai */
+.couple-duo{gap:26px;}
+.person__photo{
+  aspect-ratio:3/4; border:1px solid var(--line); border-radius:0;
+  background:linear-gradient(165deg,#22344A,#16263C); position:relative;
+}
+.person__photo::after{
+  content:''; position:absolute; inset:8px; border:1px solid rgba(201,162,39,.28); pointer-events:none;
+}
+.person__photo span{color:#8FA0B4;}
+.person__name{text-transform:uppercase; letter-spacing:.12em; font-size:18px; margin-top:18px; color:#FBF6E7;}
+.person__meta{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); margin-top:6px;}
+.person__parents{font-size:12px; color:var(--muted);}
+.person__ig{color:var(--accent); text-transform:uppercase; font-size:10px; letter-spacing:.16em;}
+.and-sign{color:var(--accent); font-size:0; height:1px; width:40px; margin:0 auto; background:var(--accent); opacity:.6;}
+
+/* countdown kotak emas */
+.cd{gap:8px;}
+.cd__box{background:transparent; border:1px solid rgba(201,162,39,.45); border-radius:0; padding:16px 2px 12px;}
+.cd__num{color:#FBF6E7; font-size:clamp(22px,7vw,29px); letter-spacing:.02em;}
+.cd__lbl{color:var(--accent); font-size:8px; letter-spacing:.2em;}
+.cd-date{text-align:center; margin-top:16px; font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);}
+
+/* acara */
+.event{background:var(--surface); border:1px solid var(--line); border-radius:0; padding:26px 20px;}
+.event__name{text-transform:uppercase; letter-spacing:.14em; font-size:16px; color:#FBF6E7;}
+.event__when{color:var(--accent); font-size:9.5px; letter-spacing:.22em; margin-top:12px;}
+.event__time{color:#EFEADA; font-size:14px;}
+.event__place{color:var(--muted);}
+.event .btn{width:100%; background:transparent; color:var(--accent); border-color:rgba(201,162,39,.5); border-radius:0; letter-spacing:.22em;}
+.map-wrap{border-color:var(--line); background:#142234;}
+.map-fallback span{color:#8FA0B4;}
+
+/* galeri */
+.gal{gap:8px;}
+.gal__item{border:1px solid var(--line); border-radius:0; background:linear-gradient(160deg,#22344A,#16263C);}
+.gal__item span{color:#8FA0B4;}
+
+/* amplop */
+.gift-card{background:var(--surface); border:1px solid var(--line); border-radius:0;}
+.gift-card__bank{color:var(--accent); letter-spacing:.24em;}
+.acct{color:#FBF6E7; letter-spacing:.1em; font-size:21px;}
+.acct-owner{color:var(--muted);}
+.btn{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); border-radius:0; letter-spacing:.22em; font-size:10.5px;}
+.btn--ghost{background:transparent; color:var(--accent); border-color:rgba(201,162,39,.5);}
+.qris{border-color:var(--line); color:#8FA0B4; background:repeating-linear-gradient(45deg,transparent 0 8px,#1B2B41 8px 9px);}
+
+/* rsvp */
+.input,.select,.textarea{background:#12202F; border-color:var(--line); color:var(--ink); border-radius:0;}
+.input::placeholder,.textarea::placeholder{color:#7C8CA0;}
+.attend label{background:transparent; border-color:var(--line); border-radius:0; color:var(--muted);}
+.attend label:has(input:checked){border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); color:#FBF6E7;}
+.wish{background:var(--surface); border-color:var(--line); border-radius:0;}
+.wish__name{color:#FBF6E7; letter-spacing:.06em;}
+.wish__tag{color:var(--accent);}
+.note{border-color:var(--accent); color:var(--muted);}
+
+/* footer */
+.credit{color:#8798AC; border-top:1px solid var(--line); margin-top:0;}
+.credit b{color:var(--accent);}
